@@ -276,8 +276,6 @@ npm run dev     # Starts on http://localhost:5173 (Vite default)
 - **No time-gated hard deletion of soft-deleted workspaces** — workspaces flagged `isDeleted: true` stay in the database indefinitely. There's no cron job that permanently purges them after a window.
 - **No email notifications** — invites are stored in the database and surfaced in-app, but no emails are sent.
 - **No file attachments on tasks or chat.**
-- **No demo seed script** — there are no demo credentials; users must register.
-
 ### Planned / In Progress
 - [ ] Unit and integration tests (Jest + Supertest)
 - [ ] CI/CD pipeline with GitHub Actions
