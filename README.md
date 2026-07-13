@@ -251,7 +251,7 @@ npm install
 npm run dev     # Starts on http://localhost:5173 (Vite default)
 ```
 
-> **Note:** The frontend Vite dev server runs on **port 5173**, not 3000. The backend runs on **port 5000** (configured via `.env`). The old README's claim of "localhost:3000" for the frontend referred to a previous CRA setup.
+> **Note:** The frontend Vite dev server runs on **port 5173**, not 3000. The backend runs on **port 5000** (configured via `.env`).
 
 ### Backend Environment Variables
 
